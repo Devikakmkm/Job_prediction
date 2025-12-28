@@ -20,14 +20,12 @@ try:
     XGBOOST_AVAILABLE = True
 except ImportError:
     XGBOOST_AVAILABLE = False
-    logging.warning("XGBoost not available, using fallback models")
 
 try:
     import lightgbm as lgb
     LIGHTGBM_AVAILABLE = True
 except ImportError:
     LIGHTGBM_AVAILABLE = False
-    logging.warning("LightGBM not available, using fallback models")
 
 logger = logging.getLogger(__name__)
 
